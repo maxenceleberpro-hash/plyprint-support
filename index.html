@@ -1,0 +1,95 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PlyPrint – Aide et confidentialité</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout : une colonne de lecture, deux sections ancrées (#assistance, #confidentialite). */
+:root {
+  --bg: #fbfaf8; --fg: #1c1b1a; --muted: #6b6560; --line: #e7e2dc; --accent: #e8590c; --card: #ffffff;
+  --display: "Instrument Serif", Georgia, serif;
+  --body: "Inter", -apple-system, system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #161514; --fg: #f1eeea; --muted: #a39c95; --line: #2d2a27; --accent: #ff7a33; --card: #1e1c1b; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #161514; --fg: #f1eeea; --muted: #a39c95; --line: #2d2a27; --accent: #ff7a33; --card: #1e1c1b; color-scheme: dark }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 40px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 48px; }
+header { display: grid; gap: 12px; }
+header .brand { font-weight: 600; color: var(--accent); letter-spacing: .04em; text-transform: uppercase; font-size: 13px; }
+h1 { font-family: var(--display); font-weight: 400; font-size: 2.6rem; line-height: 1.05; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 400; font-size: 2rem; margin: 0 0 8px; }
+h3 { font-size: 1rem; font-weight: 600; margin: 24px 0 4px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 20px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+nav a { color: var(--fg); text-decoration: none; border: 1px solid var(--line); background: var(--card); padding: 6px 14px; border-radius: 999px; font-size: 14px; }
+nav a:hover, nav a:focus-visible { border-color: var(--accent); outline: none; }
+section { border-top: 1px solid var(--line); padding-top: 32px; scroll-margin-top: 16px; }
+.contact { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+.contact strong { color: var(--accent); }
+.muted { color: var(--muted); font-size: 14px; }
+</style>
+</head><body>
+
+<div class="wrap">
+  <header>
+    <div class="brand">PlyPrint</div>
+    <h1>Aide et confidentialité</h1>
+    <p>PlyPrint place plusieurs bons d'envoi, photos ou documents sur une même feuille, recadrés et à la bonne taille, puis les imprime avec AirPrint ou sur une imprimante thermique.</p>
+    <nav><a href="#assistance">Assistance</a><a href="#confidentialite">Politique de confidentialité</a></nav>
+  </header>
+
+  <section id="assistance">
+    <h2>Assistance</h2>
+    <div class="contact">
+      <p><strong>Nous contacter</strong></p>
+      <p id="contact-line">Une question, un bon d'envoi mal recadré, une idée ? Écrivez-nous à <a href="mailto:maxenceleber.pro@gmail.com" style="color:var(--accent);font-weight:600">maxenceleber.pro@gmail.com</a>. Nous répondons en général sous 48 heures.</p>
+    </div>
+
+    <h3>Mon bon d'envoi n'est pas recadré correctement</h3>
+    <p>Mondial Relay et Relais Colis sont reconnus automatiquement. Pour les autres transporteurs, PlyPrint repère le grand cadre noir « à coller ». Si le résultat ne convient pas, touchez le bon puis ajustez les poignées de recadrage à la main.</p>
+
+    <h3>PlyPrint n'apparaît pas dans la feuille de partage</h3>
+    <p>Dans la rangée d'apps de la feuille de partage, faites défiler jusqu'au bout et touchez « Plus », puis activez PlyPrint.</p>
+
+    <h3>Imprimer sur une imprimante thermique</h3>
+    <p>Choisissez le format 10 × 15 cm (4 × 6"). Si votre imprimante est compatible AirPrint, imprimez directement ; sinon, exportez en PNG ou en PDF et ouvrez le fichier dans l'app de l'imprimante.</p>
+
+    <h3>Mes impressions sont trop petites ou décalées</h3>
+    <p>Dans la fenêtre d'impression, vérifiez que le format de papier choisi correspond à celui de la planche et que la mise à l'échelle est réglée sur 100 %.</p>
+  </section>
+
+  <section id="confidentialite">
+    <h2>Politique de confidentialité</h2>
+    <p class="muted">Dernière mise à jour : 27 novembre 2026</p>
+
+    <h3>En résumé</h3>
+    <p>PlyPrint ne collecte aucune donnée. Tout ce que vous importez reste sur votre appareil.</p>
+
+    <h3>Données traitées sur l'appareil</h3>
+    <ul>
+      <li>Les photos, PDF et documents que vous importez sont traités uniquement sur votre iPhone ou iPad, pour les recadrer, les mettre en page et les imprimer.</li>
+      <li>La lecture du destinataire et du numéro de suivi sur les bons d'envoi se fait sur l'appareil, avec les outils d'Apple. Aucun texte n'est envoyé à un serveur.</li>
+      <li>Vos planches sont enregistrées localement dans l'app. Elles disparaissent si vous les supprimez ou si vous désinstallez PlyPrint.</li>
+    </ul>
+
+    <h3>Autorisations</h3>
+    <ul>
+      <li><strong>Photos</strong> : pour afficher vos photos récentes et les importer. PlyPrint ne lit que ce dont il a besoin pour l'impression.</li>
+      <li><strong>Appareil photo</strong> : pour scanner des documents. Les images ne quittent pas l'appareil.</li>
+    </ul>
+    <p>Vous pouvez retirer ces autorisations à tout moment dans Réglages › PlyPrint.</p>
+
+    <h3>Ce que PlyPrint ne fait pas</h3>
+    <ul>
+      <li>Pas de compte, pas de publicité, pas de mesure d'audience.</li>
+      <li>Aucun suivi entre apps ou sites, aucun partage avec des tiers.</li>
+      <li>Aucune connexion à un serveur de PlyPrint.</li>
+    </ul>
+
+    <h3>Impression</h3>
+    <p>Quand vous imprimez, le document est envoyé à l'imprimante que vous choisissez, via AirPrint ou l'app de votre imprimante. Ces échanges relèvent de votre imprimante et de son fabricant.</p>
+
+    <h3>Contact</h3>
+    <p>Pour toute question sur cette politique, utilisez l'adresse indiquée dans la section <a href="#assistance" style="color:var(--accent)">Assistance</a>.</p>
+  </section>
+</div>
+</body></html>
